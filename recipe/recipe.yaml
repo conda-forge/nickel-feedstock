@@ -1,5 +1,5 @@
 context:
-  version: "1.18.0"
+  version: "1.19.0"
 
 package:
   name: nickel
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/tweag/nickel/archive/${{ version }}.tar.gz
-  sha256: ddcac13684c1fc174a45e0e179ff4ef9433eb08f08bbf4b386dc722cf64ab2d5
+  sha256: 0217961804fe514c1fd2fb4bb4811a4ea750a571184271dfe682258961eaa02f
 
 build:
   number: 0
